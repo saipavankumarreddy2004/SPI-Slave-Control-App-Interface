@@ -1,4 +1,5 @@
 # SPI Top Architecture
+![SPI Top Architecture](./spi_top_architecture.jpeg)
 
 ## 1. Project Overview
 
