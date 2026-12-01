@@ -1,6 +1,5 @@
 # SPI Top Architecture
-![SPI Top Architecture](./spi_top_architecture.jpeg)
-
+![SPI Top Architecture](https://raw.githubusercontent.com/saipavankumarreddy2004/SPI-Slave-Control-App-Interface/main/docs/spi_top_architecture.jpeg)
 ## 1. Project Overview
 
 The SPI Slave Controller is designed using Verilog HDL and integrated with an AMBA APB (Advanced Peripheral Bus) interface.
